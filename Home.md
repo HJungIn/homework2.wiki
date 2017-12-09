@@ -3,9 +3,9 @@ Welcome to the homework2 wiki!
 1. DB에 저장 <br/>
  수강했던 교과목을 DB에 classes라는 이름으로 저장한다.
 
-2. 로그인/로그아웃
- 처음 웹페이지를 접속하면 인증의 유무를 체크하기 위해 username과 password를 입력한다.
- 만약 username이나 password가 맞지 않다면 다시 시도하라는 경고가 뜬다.
+2. 로그인/로그아웃 <br/>
+ 처음 웹페이지를 접속하면 인증의 유무를 체크하기 위해 username과 password를 입력한다.<br/>
+ 만약 username이나 password가 맞지 않다면 다시 시도하라는 경고가 뜬다.<br/>
  또한 메인 페이지에 가면 logout이라는 링크를 연결해서 클릭시 로그아웃이 되고 로그아웃이 되었다는 메시지가 뜬다
 
 3. 메인 화면에 들어가면 여러 링크가 있는데, 
