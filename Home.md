@@ -1,6 +1,6 @@
 Welcome to the homework2 wiki!
 
-1. DB에 저장
+1. DB에 저장 <br/>
  수강했던 교과목을 DB에 classes라는 이름으로 저장한다.
 
 2. 로그인/로그아웃
